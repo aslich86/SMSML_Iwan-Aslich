@@ -1,0 +1,98 @@
+artifact_path: model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 2.19.0
+model_size_bytes: 3965297
+model_uuid: a3f3d238a3ed4075a686105d5e0d7615
+run_id: 6d14e9c0501c4397a0a459b0966054a6
+signature:
+  inputs: '[{"type": "long", "name": "AREA", "required": true}, {"type": "double",
+    "name": "PERIMETER", "required": true}, {"type": "double", "name": "MAJOR_AXIS",
+    "required": true}, {"type": "double", "name": "MINOR_AXIS", "required": true},
+    {"type": "double", "name": "ECCENTRICITY", "required": true}, {"type": "double",
+    "name": "EQDIASQ", "required": true}, {"type": "double", "name": "SOLIDITY", "required":
+    true}, {"type": "long", "name": "CONVEX_AREA", "required": true}, {"type": "double",
+    "name": "EXTENT", "required": true}, {"type": "double", "name": "ASPECT_RATIO",
+    "required": true}, {"type": "double", "name": "ROUNDNESS", "required": true},
+    {"type": "double", "name": "COMPACTNESS", "required": true}, {"type": "double",
+    "name": "SHAPEFACTOR_1", "required": true}, {"type": "double", "name": "SHAPEFACTOR_2",
+    "required": true}, {"type": "double", "name": "SHAPEFACTOR_3", "required": true},
+    {"type": "double", "name": "SHAPEFACTOR_4", "required": true}, {"type": "double",
+    "name": "meanRR", "required": true}, {"type": "double", "name": "meanRG", "required":
+    true}, {"type": "double", "name": "meanRB", "required": true}, {"type": "double",
+    "name": "StdDevRR", "required": true}, {"type": "double", "name": "StdDevRG",
+    "required": true}, {"type": "double", "name": "StdDevRB", "required": true}, {"type":
+    "double", "name": "skewRR", "required": true}, {"type": "double", "name": "skewRG",
+    "required": true}, {"type": "double", "name": "skewRB", "required": true}, {"type":
+    "double", "name": "kurtosisRR", "required": true}, {"type": "double", "name":
+    "kurtosisRG", "required": true}, {"type": "double", "name": "kurtosisRB", "required":
+    true}, {"type": "long", "name": "entropyRR", "required": true}, {"type": "long",
+    "name": "entropyRG", "required": true}, {"type": "long", "name": "entropyRB",
+    "required": true}, {"type": "double", "name": "meanH", "required": true}, {"type":
+    "double", "name": "meanS", "required": true}, {"type": "double", "name": "meanV",
+    "required": true}, {"type": "double", "name": "StdDevH", "required": true}, {"type":
+    "double", "name": "StdDevS", "required": true}, {"type": "double", "name": "StdDevV",
+    "required": true}, {"type": "double", "name": "skewH", "required": true}, {"type":
+    "double", "name": "skewS", "required": true}, {"type": "double", "name": "skewV",
+    "required": true}, {"type": "double", "name": "kurtosisH", "required": true},
+    {"type": "double", "name": "kurtosisS", "required": true}, {"type": "double",
+    "name": "kurtosisV", "required": true}, {"type": "double", "name": "entropyH",
+    "required": true}, {"type": "double", "name": "entropyS", "required": true}, {"type":
+    "double", "name": "entropyV", "required": true}, {"type": "double", "name": "meanL",
+    "required": true}, {"type": "double", "name": "meanA", "required": true}, {"type":
+    "double", "name": "meanB", "required": true}, {"type": "double", "name": "StdDevL",
+    "required": true}, {"type": "double", "name": "StdDevA", "required": true}, {"type":
+    "double", "name": "StdDevB", "required": true}, {"type": "double", "name": "skewL",
+    "required": true}, {"type": "double", "name": "skewA", "required": true}, {"type":
+    "double", "name": "skewB", "required": true}, {"type": "double", "name": "kurtosisL",
+    "required": true}, {"type": "double", "name": "kurtosisA", "required": true},
+    {"type": "double", "name": "kurtosisB", "required": true}, {"type": "long", "name":
+    "entropyL", "required": true}, {"type": "long", "name": "entropyA", "required":
+    true}, {"type": "long", "name": "entropyB", "required": true}, {"type": "double",
+    "name": "meanY", "required": true}, {"type": "double", "name": "meanCb", "required":
+    true}, {"type": "double", "name": "meanCr", "required": true}, {"type": "double",
+    "name": "StdDevY", "required": true}, {"type": "double", "name": "StdDevCb", "required":
+    true}, {"type": "double", "name": "StdDevCr", "required": true}, {"type": "double",
+    "name": "skewY", "required": true}, {"type": "double", "name": "skewCb", "required":
+    true}, {"type": "double", "name": "skewCr", "required": true}, {"type": "double",
+    "name": "kurtosisY", "required": true}, {"type": "double", "name": "kurtosisCb",
+    "required": true}, {"type": "double", "name": "kurtosisCr", "required": true},
+    {"type": "long", "name": "entropyY", "required": true}, {"type": "long", "name":
+    "entropyCb", "required": true}, {"type": "long", "name": "entropyCr", "required":
+    true}, {"type": "double", "name": "meanXX", "required": true}, {"type": "double",
+    "name": "meanYY", "required": true}, {"type": "double", "name": "meanZZ", "required":
+    true}, {"type": "double", "name": "StdDevXX", "required": true}, {"type": "double",
+    "name": "StdDevYY", "required": true}, {"type": "double", "name": "StdDevZZ",
+    "required": true}, {"type": "double", "name": "skewXX", "required": true}, {"type":
+    "double", "name": "skewYY", "required": true}, {"type": "double", "name": "skewZZ",
+    "required": true}, {"type": "double", "name": "kurtosisXX", "required": true},
+    {"type": "double", "name": "kurtosisYY", "required": true}, {"type": "double",
+    "name": "kurtosisZZ", "required": true}, {"type": "double", "name": "entropyXX",
+    "required": true}, {"type": "double", "name": "entropyYY", "required": true},
+    {"type": "double", "name": "entropyZZ", "required": true}, {"type": "double",
+    "name": "ALLdaub4RR", "required": true}, {"type": "double", "name": "ALLdaub4RG",
+    "required": true}, {"type": "double", "name": "ALLdaub4RB", "required": true},
+    {"type": "double", "name": "ALLdaub4H", "required": true}, {"type": "double",
+    "name": "ALLdaub4S", "required": true}, {"type": "double", "name": "ALLdaub4V",
+    "required": true}, {"type": "double", "name": "ALLdaub4L", "required": true},
+    {"type": "double", "name": "ALLdaub4a", "required": true}, {"type": "double",
+    "name": "ALLdaub4b", "required": true}, {"type": "double", "name": "ALLdaub4Y",
+    "required": true}, {"type": "double", "name": "ALLdaub4Cb", "required": true},
+    {"type": "double", "name": "ALLdaub4Cr", "required": true}, {"type": "double",
+    "name": "ALLdaub4XX", "required": true}, {"type": "double", "name": "ALLdaub4YY",
+    "required": true}, {"type": "double", "name": "ALLdaub4ZZ", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+utc_time_created: '2026-04-13 11:45:46.686608'
